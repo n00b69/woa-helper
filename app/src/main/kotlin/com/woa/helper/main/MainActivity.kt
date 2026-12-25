@@ -1106,7 +1106,7 @@ class MainActivity : Activity() {
         val winPath = MountManager.getWinPath()
 
         var needWindowsBackup = Pref.getForceBackupWindows(this) ||
-            (Pref.getBackupIfNoneWindows(this) && ShellManager.isEmpty("ls $winPath | grep boot.img", master = true))
+            (Pref.getBackupIfNoneWindows(this) && ShellManager.isEmpty("ls $winPath | grep boot.img"))
         val needAndroidBackup = Pref.getForceBackupAndroid(this) ||
             (Pref.getBackupIfNoneAndroid(this) && ShellManager.isEmpty("find /sdcard/WOAHelper/Backups | grep boot.img"))
         val needDevcfgCopy = Pref.getDevcfg1(this) && Pref.getDevcfg2(this)
