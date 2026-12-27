@@ -105,6 +105,7 @@
                     <com.woa.helper.main.Button
                         android:id="@+id/atlasos"
                         style="@style/button"
+                        android:visibility="gone"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:minHeight="@dimen/toolbox_button_height"
