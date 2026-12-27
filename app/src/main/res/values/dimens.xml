@@ -13,7 +13,7 @@
     <dimen name="settings_icon_size">33.3dp</dimen>
     <dimen name="settings_row_height">46.7dp</dimen>
     <dimen name="button_icon_size">64dp</dimen>
-    <dimen name="toolbox_button_height">73.3dp</dimen>
+    <dimen name="toolbox_button_height">80dp</dimen>
     <dimen name="info_container_height">200dp</dimen>
     <dimen name="info_container_side_margin">20dp</dimen>
     <dimen name="chip_height">20dp</dimen>
